@@ -22,17 +22,17 @@
   },
   "dependencies": {
     "@nuxtjp/contact-form": "0.1.0",
-    "@nuxtjp/localized-site": "0.5.1",
+    "@nuxtjp/localized-site": "0.5.2",
     "nuxt": "4.6.2",
-    "vue": "3.5.44"
+    "vue": "3.5.47"
   },
   "devDependencies": {
-    "@nuxtjp/dependency-security": "0.2.1",
+    "@nuxtjp/dependency-security": "0.2.3",
     "@types/node": "24.19.2",
     "@zixcel/provider-cloudflare": "0.2.0",
     "typescript": "5.9.3",
-    "vue-tsc": "3.3.13",
-    "wrangler": "4.151.1"
+    "vue-tsc": "3.4.1",
+    "wrangler": "4.171.1"
   },
   "pnpm": {
     "overrides": {
